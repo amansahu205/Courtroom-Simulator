@@ -136,7 +136,7 @@ Courtroom-Simulator/
 
 ## 🚀 Quick Start
 
-## 1) Backend (FastAPI)
+### 1) Backend (FastAPI)
 
 ```bash
 cd backend
@@ -148,7 +148,7 @@ python main.py
 
 Backend default URL: `http://localhost:8000`
 
-## 2) Frontend
+### 2) Frontend
 
 ```bash
 cd frontend
@@ -158,7 +158,7 @@ npm run dev
 
 Frontend default URL: `http://localhost:8080`
 
-## 3) Conversation API (required for live transcript WS)
+### 3) Conversation API (required for live transcript WS)
 
 ```bash
 cd frontend
