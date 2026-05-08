@@ -27,21 +27,18 @@ It combines:
 ```mermaid
 flowchart LR
     U[User in Browser]
-
     subgraph FE[Frontend - React + Vite]
       H[Home / Configure / Trial Simulation]
-      VOICE[@elevenlabs/react useConversation]
+      VOICE["@elevenlabs/react useConversation"]
       STRAT[Strategy Panel]
       DOCS[Document Dashboard + Viewer]
     end
-
     subgraph NODE[Conversation API - Node/Express + WS :3001]
       C1[POST /api/conversation]
       C2[POST /api/conversation/clear]
       C3[GET /api/conversation/updates]
       C4[WS /ws/transcription]
     end
-
     subgraph PY[Backend - FastAPI :8000]
       P1[GET /signed-url]
       P2[POST /api/cases/{case_id}/pdf]
@@ -50,18 +47,15 @@ flowchart LR
       P5[POST|GET /api/cases/{case_id}/judgement]
       P6[GET /api/cases/{case_id}/files/{filename}]
     end
-
     subgraph EXT[External Services]
       EL[ElevenLabs]
       DB[(Databricks Volume + SQL)]
       GM[Google Gemini]
     end
-
     U --> FE
     FE --> NODE
     FE --> PY
     FE --> EL
-
     PY --> DB
     PY --> GM
     PY --> EL
