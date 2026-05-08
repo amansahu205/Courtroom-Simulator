@@ -33,7 +33,7 @@ flowchart LR
       STRAT[Strategy Panel]
       DOCS[Document Dashboard + Viewer]
     end
-    subgraph NODE[Conversation API - Node/Express + WS :3001]
+    subgraph NODE["Conversation API - Node/Express + WS :3001"]
       C1[POST /api/conversation]
       C2[POST /api/conversation/clear]
       C3[GET /api/conversation/updates]
@@ -41,11 +41,11 @@ flowchart LR
     end
     subgraph PY[Backend - FastAPI :8000]
       P1[GET /signed-url]
-      P2[POST /api/cases/{case_id}/pdf]
+      P2["POST /api/cases/{case_id}/pdf"]
       P3[POST /conversation-upload]
       P4[POST /api/query]
-      P5[POST|GET /api/cases/{case_id}/judgement]
-      P6[GET /api/cases/{case_id}/files/{filename}]
+      P5["POST|GET /api/cases/{case_id}/judgement"]
+      P6["GET /api/cases/{case_id}/files/{filename}"]
     end
     subgraph EXT[External Services]
       EL[ElevenLabs]
